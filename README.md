@@ -82,6 +82,12 @@ flowchart LR
 
 ---
 
+## 📚 Learning resources
+
+Courses, books, docs and repos that helped me learn, with a note on why: [nimat.dev/resources](https://nimat.dev/resources) · [GitHub repo](https://github.com/nimatrazmjo/learning-resources)
+
+---
+
 ## 🌱 Currently learning
 
 - The Grafana observability stack: Prometheus, Loki and Tempo
