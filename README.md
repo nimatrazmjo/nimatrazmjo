@@ -22,6 +22,42 @@ I build and run production web services end to end: React and Next.js front ends
 
 ---
 
+## 👀 A closer look
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/focusguard-lock.jpg" height="380" alt="FocusGuard home screen with blocking locked on until a set time"></td>
+    <td align="center"><img src="assets/focusguard-sites.jpg" height="380" alt="FocusGuard list of blocked apps and websites"></td>
+    <td align="center"><img src="assets/diagramhq.jpg" width="480" alt="DiagramHQ canvas showing the services of an online shop and the calls between them"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><b>FocusGuard</b>: lock blocking on until a time you choose</td>
+    <td align="center"><b>DiagramHQ</b>: container view of a microservices shop</td>
+  </tr>
+</table>
+
+**How ephemeral-environments wakes a sleeping preview:** idle branches run zero pods. The first request is held while KEDA starts one.
+
+```mermaid
+flowchart LR
+    B[Browser] --> I[Ingress]
+    I --> K[KEDA HTTP interceptor]
+    K -->|pod running| A[Preview app]
+    K -->|zero pods| H[Hold request]
+    H -->|scale 0 to 1| A
+```
+
+---
+
+## 💼 Career highlights
+
+- **Korn Ferry:** built a FastAPI pipeline that feeds third-party job-competency data to both the product and an ML model, and sped up the main page with caching and query work
+- **Draft Nation:** led a live sports platform that polls several score feeds at once and pushes updates over WebSockets
+- **EliteBrains:** built a coding-assessment platform that runs and scores candidate code automatically
+- **NETLINKS:** led a job portal's move from a PHP monolith to microservices, and built an education portal serving 1M+ users
+
+---
+
 ## 🛠️ Tech stack
 
 **Languages:** `TypeScript` `Python` `Swift` `Bash` `SQL`
@@ -35,6 +71,14 @@ I build and run production web services end to end: React and Next.js front ends
 **Cloud & DevOps:** `AWS` `Azure` `Kubernetes` `Docker` `Helm` `Terraform / OpenTofu` `Flux` `OpenTelemetry` `GitHub Actions`
 
 **AI engineering:** `Claude API` `Tool use` `MCP` `Agent skills & subagents` `Evals`
+
+---
+
+## ✍️ Writing
+
+- [Automating Real Projects with Ansible and Docker](https://nimatrazmjo.substack.com/p/automating-real-projects-with-ansible)
+- [Introducing Bun 1.0: A Game-Changing Toolkit for JavaScript and TypeScript Developers](https://medium.com/swlh/introducing-bun-1-0-a-game-changing-toolkit-for-javascript-and-typescript-developers-19776aeb9c8)
+- [Git config with Multiple Email Addresses](https://nimatrazmjo.medium.com/git-config-with-multiple-email-addresses-c83886dfbb87)
 
 ---
 
