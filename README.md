@@ -13,7 +13,8 @@ I build and run production web services end to end: React and Next.js front ends
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**FocusGuard**](https://github.com/nimatrazmjo/focus-gaurd) ([App Store](https://apps.apple.com/us/app/focusguard-block-apps/id6842749385)) | iOS app that blocks distracting apps and websites, on demand or on a schedule | Swift, SwiftUI, Screen Time API |
-| [**agent-skills-kit**](https://github.com/nimatrazmjo/agent-skills-kit) | One set of skills, rules and subagents for Claude Code, Copilot, Codex and Antigravity | Python, pytest, GitHub Actions |
+| [**agent-skills-kit**](https://github.com/nimatrazmjo/agent-skills-kit) ([guide](https://nimat.dev/resources/guides/agent-skills-kit)) | One set of skills, rules and subagents for Claude Code, Copilot, Codex and Antigravity | Python, pytest, GitHub Actions |
+| [**harness-bootstrap**](https://github.com/nimatrazmjo/harness-bootstrap) ([guide](https://nimat.dev/resources/guides/harness-bootstrap)) | Build harness for coding agents: state kept in the repo, an independent check per feature, and git hooks that block bad commits | Markdown, Python, Shell |
 | [**ephemeral-environments**](https://github.com/nimat-dev/ephemeral-environments) | Per-branch preview environments on AKS that scale to zero and wake on request | Kubernetes, Helm, KEDA, Flux, OpenTofu, Azure |
 | [**argus**](https://github.com/nimatrazmjo/argus) | Self-hosted Kubernetes observability reference platform with alerting, anomaly detection and alert correlation | OpenTelemetry, ClickHouse, SigNoz, Helm, Terraform |
 | [**ShellMind**](https://github.com/nimat-dev/ShellMind) | Drive Claude Code on your own machine from your phone | TypeScript, React Native, Expo, WebSockets |
@@ -82,7 +83,12 @@ flowchart LR
 
 ---
 
-## 📚 Learning resources
+## 📚 Guides and learning resources
+
+Step-by-step guides with screenshots and one example you can follow along:
+
+- [Set up a build harness for your coding agent](https://nimat.dev/resources/guides/harness-bootstrap)
+- [Give your coding agent skills and guardrails](https://nimat.dev/resources/guides/agent-skills-kit)
 
 Courses, books, docs and repos that helped me learn, with a note on why: [nimat.dev/resources](https://nimat.dev/resources) · [GitHub repo](https://github.com/nimatrazmjo/learning-resources)
 
